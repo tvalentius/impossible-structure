@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="darkreader-lock">
+  <title>Impossible Structure: OLE Coordinate System</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white' stroke='black' stroke-width='1.5' stroke-linejoin='round'><path d='M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10'/></svg>">
+  <script>
+    // Before first paint, so a dark page never flashes white.
+    try { var saved = localStorage.getItem('theme'); } catch (e) {}
+    document.documentElement.dataset.theme = saved === 'dark' || saved === 'light' ? saved
+      : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  </script>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Block world. Drag to rotate, scroll to zoom."></canvas>
+
+  <header>
+    <h1 id="title"></h1>
+    <p id="caption"></p>
+    <div class="actions">
+      <button id="flip" class="text"></button>
+      <button id="theme" class="text" title="Invert the colours (D)"></button>
+    </div>
+  </header>
+
+  <nav id="tools" aria-label="Tools"></nav>
+  <nav id="scenes" aria-label="Scenes"></nav>
+  <p id="status" role="status"></p>
+
+  <footer>Trimikha Valentius, 2026. based on OLE Coordinate System</a> by Jun Fujiki, 2006</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

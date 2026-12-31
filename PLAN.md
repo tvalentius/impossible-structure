@@ -1,0 +1,4 @@
+- Create a JS adaption of OLE coordinate system by Jun Fujiki that is inspired by MC Escher paintings.
+- Stack using Three.js and should be available to be run via browser
+- Here is the reference from Youtube : https://www.youtube.com/watch?v=4WM7jv7yMro 
+- Other literature reference : https://web.archive.org/web/20080430140117/http://tserve01.aid.design.kyushu-u.ac.jp/~fujiki/ole_coordinate_system/index.html 
