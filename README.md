@@ -12,6 +12,12 @@ npm test         # rules of the engine, no browser needed
 npm run build    # static site in dist/ (serve it over http; npm run preview does that)
 ```
 
+## Deploy
+
+Before the GitHub Actions deployment can run, a repository administrator must enable GitHub Pages:
+in **Settings → Pages**, under **Build and deployment**, set **Source** to **GitHub Actions**.
+Then rerun the failed deployment from the Actions tab, or run the deploy workflow manually.
+
 ## The five rules
 
 | | What you see | What happens |
